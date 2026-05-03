@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>World Coins Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1 id="chrome-title">World Coins Website</h1>
+      <p id="chrome-subtitle">Explore bills, coins, and mints across nations and years.</p>
+    </header>
+
+    <main id="app"></main>
+
+    <template id="home-template">
+      <section class="panel home-panel">
+        <div class="home-lang-row controls">
+          <label for="home-lang-select" id="home-lang-label">Language</label>
+          <select id="home-lang-select" aria-label="Interface language"></select>
+        </div>
+        <p class="home-intro"></p>
+        <h2 class="home-heading"></h2>
+        <p class="home-tagline"></p>
+        <div class="button-row home-button-row">
+          <button type="button" data-type="coins">Coins</button>
+          <button type="button" data-type="bills">Bills</button>
+          <button type="button" data-type="mints">Mints</button>
+          <button type="button" id="open-reference">U.S. complete reference</button>
+        </div>
+      </section>
+    </template>
+
+    <template id="reference-template">
+      <section class="panel">
+        <div class="panel-header">
+          <h2 id="reference-panel-title"></h2>
+          <button id="back-from-reference" type="button"></button>
+        </div>
+        <p id="reference-panel-hint" class="hint"></p>
+        <div class="controls">
+          <label id="reference-search-label" for="reference-search"></label>
+          <input id="reference-search" type="text" />
+        </div>
+        <pre id="reference-content" class="reference-content"></pre>
+      </section>
+    </template>
+
+    <template id="map-template">
+      <section class="panel">
+        <div class="panel-header">
+          <h2 id="map-title"></h2>
+          <button id="back-home" type="button"></button>
+        </div>
+        <p id="map-hint" class="hint"></p>
+        <section class="world-map-wrap">
+          <div id="leaflet-map" class="leaflet-map-el" role="application" aria-label="Map"></div>
+        </section>
+        <div id="map-grid" class="map-grid"></div>
+        <section class="timeline-wrap">
+          <label for="year-slider"><span id="timeline-label-prefix"></span> <strong id="year-label"></strong></label>
+          <input id="year-slider" type="range" />
+          <small id="timeline-info"></small>
+        </section>
+      </section>
+    </template>
+
+    <template id="nation-template">
+      <section class="panel">
+        <div class="panel-header">
+          <h2 id="nation-title"></h2>
+          <button id="back-map" type="button"></button>
+        </div>
+        <p id="nation-subtitle"></p>
+        <div id="nation-mint-section" class="nation-mint-section" hidden>
+          <div class="controls nation-mint-controls">
+            <label for="nation-mint-select" id="nation-mint-field-label"></label>
+            <select id="nation-mint-select" aria-describedby="nation-mint-help"></select>
+          </div>
+          <p id="nation-mint-help" class="hint nation-mint-help"></p>
+        </div>
+        <div id="item-list" class="list"></div>
+      </section>
+    </template>
+
+    <template id="denomination-template">
+      <section class="panel">
+        <div class="panel-header">
+          <h2 id="denom-title"></h2>
+          <button id="back-nation" type="button"></button>
+        </div>
+        <p id="denom-range"></p>
+        <div class="detail-toolbar">
+          <div class="controls">
+            <label for="design-select">Design</label>
+            <select id="design-select"></select>
+          </div>
+          <div id="detail-mint-block" class="controls" hidden>
+            <label for="detail-mint-select">Mint</label>
+            <select id="detail-mint-select" aria-label="Filter by mint mark"></select>
+          </div>
+        </div>
+        <article class="card research-card">
+          <h3 id="research-card-title"></h3>
+          <ul id="facts-list" class="facts-list"></ul>
+          <p id="source-count" class="hint"></p>
+          <ul id="sources-preview" class="facts-list sources-preview-list"></ul>
+        </article>
+        <section class="cards-wrap">
+          <article class="card detail-table-card">
+            <h3 id="detail-table-title"></h3>
+            <div class="detail-table-scroll">
+              <table class="detail-table">
+                <thead>
+                  <tr>
+                    <th>Designs</th>
+                    <th>Date</th>
+                    <th>Mintmark</th>
+                    <th>Mint facility</th>
+                    <th>Variety</th>
+                    <th>Strike</th>
+                    <th>Error</th>
+                    <th>Mintage</th>
+                    <th>Composition</th>
+                  </tr>
+                </thead>
+                <tbody id="detail-table-body"></tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+      </section>
+    </template>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./world-territories-data.js"></script>
+    <script src="./world-stub-templates.js"></script>
+    <script src="./i18n-messages.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

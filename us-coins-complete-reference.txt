@@ -1,0 +1,124 @@
+U.S. Coins Complete Reference: 1792-Present
+
+Imported from user-provided source material (Claude compilation), May 2026.
+
+TABLE OF CONTENTS
+- Historical Overview
+- Mint Facilities & Mint Marks
+- Obsolete Denominations
+- Circulating Denominations
+- Bullion & Commemoratives
+- Error Coin Types
+- Key Variety Types
+- Grading Overview
+- Coinage Acts Timeline
+
+HISTORICAL OVERVIEW
+- Coinage Act of 1792 established the U.S. Mint and decimal coinage.
+- First delivered circulating coins: 1793 cents.
+- Half disme (1792) referenced as earliest federal silver issue.
+- Core eras:
+  - 1793-1836 Early federal types
+  - 1836-1891 Seated Liberty era
+  - 1892-1916 Barber era
+  - 1913-1947 Renaissance designs
+  - 1965-present clad and program coinage
+
+MINT FACILITIES & MARKS
+- Philadelphia: no mint mark historically; "P" on many modern issues
+- New Orleans: O
+- Charlotte: C (gold only)
+- Dahlonega: D (gold only, pre-Denver era)
+- San Francisco: S
+- Carson City: CC
+- Denver: D
+- West Point: W
+
+OBSOLETE DENOMINATIONS
+- Half Cent (1793-1857)
+- Large Cent (1793-1857)
+- Two-Cent (1864-1873)
+- Three-Cent Silver (1851-1873)
+- Three-Cent Nickel (1865-1889)
+- Half Dime (1792/1794-1873 context)
+- Twenty-Cent (1875-1878)
+- Trade Dollar (1873-1885)
+- Gold Dollar (1849-1889)
+- Quarter Eagle $2.50 (1796-1929)
+- Three Dollar Gold (1854-1889)
+- Half Eagle $5 (1795-1929)
+- Eagle $10 (1795-1933)
+- Double Eagle $20 (1849-1933)
+
+CIRCULATING DENOMINATIONS
+Cent
+- Large cent: 1793-1857
+- Small cent era: Flying Eagle, Indian, Lincoln subtypes
+- Key cited dates include 1909-S VDB, 1914-D, 1922 no D, 1943 bronze, 1955 DDO
+
+Nickel
+- Shield, Liberty, Buffalo, Jefferson families
+- Wartime silver alloy period: 1942-1945
+- Notable cited pieces: 1913 Liberty nickel, 1937-D 3-legged, 1950-D
+
+Dime
+- Draped Bust through Roosevelt
+- Silver through 1964, clad after 1965 change
+- Notables cited: 1894-S, 1916-D, 1942/41, 1982 no P
+
+Quarter
+- Draped Bust through Washington and modern programs
+- Silver through 1964, clad after
+- Notables cited: 1796, 1916 SLQ, 1918/17-S, 1932-D/S
+
+Half Dollar
+- Flowing Hair through Kennedy
+- 90% silver through 1964, 40% silver 1965-1970, clad after
+- Notables cited: 1796, 1838-O, 1873-S no arrows, 1964 issue impact
+
+Dollar
+- Flowing Hair, Draped Bust, Morgan, Peace, then modern small dollars
+- Trade dollar, Ike, SBA, Sacagawea/Native American, Presidential, Innovation
+- Notables cited: 1804, 1893-S Morgan, 1921 Peace, 2000 mule error
+
+BULLION & COMMEMORATIVES
+- American Gold Eagle (1986-present)
+- American Silver Eagle (1986-present)
+- American Platinum Eagle (1997-present)
+- American Gold Buffalo (2006-present)
+- Modern commemoratives resumed in 1982 era.
+
+ERROR COIN TYPES (GENERAL)
+- Planchet: clipped, wrong planchet, lamination, blanks
+- Die: doubled die, RPM, OMM, overdate, cud, crack
+- Strike: off-center, broadstrike, brockage, struck-through, mule
+- Famous examples commonly cited: 1943 bronze cent, 1944 steel cent,
+  1955 DDO, 1969-S DDO, 1937-D 3-legged, 2000-P mule.
+
+KEY VARIETY TYPES
+- DDO/DDR, RPM, OMM, Overdate
+- Large/Small Date, Large/Small Motto
+- With/Without Arrows, With/Without Rays
+- VDB/No VDB
+- Wide AM / Close AM
+- Full strike designations (FB, FS, FBL, FH)
+
+GRADING OVERVIEW
+- Sheldon scale P-1 to MS-70 / PR-70
+- Major services: PCGS, NGC, ANACS, ICG
+
+COINAGE ACTS TIMELINE (SELECT)
+- 1792 Coinage Act
+- 1834 gold adjustment
+- 1857 small cent transition
+- 1864 bronze cent + two-cent / motto context
+- 1866 five-cent nickel authorization
+- 1873 major reforms
+- 1965 clad transition
+- 1982 cent composition change
+- Modern series acts (State Quarters, ATB, American Women)
+
+DEVELOPER NOTE
+This file is a concise imported reference layer intended for website integration.
+For legal-grade precision, cross-check each field against U.S. Mint primary records
+and current annual numismatic references before publishing hard valuations.
