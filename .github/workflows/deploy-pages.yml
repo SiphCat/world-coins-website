@@ -1,5 +1,10 @@
 # Publishes this static site to GitHub Pages (free for public repos).
-# After the first push: Repo → Settings → Pages → Build and deployment → Source: GitHub Actions.
+#
+# One-time setup on GitHub (required before the first deploy succeeds):
+#   Repo → Settings → Pages → Build and deployment → Source: "GitHub Actions"
+#   (If you skip this, deployment can fail until Pages is enabled.)
+#
+# Then push to `main` or re-run this workflow from the Actions tab.
 
 name: Deploy to GitHub Pages
 
@@ -38,14 +43,14 @@ jobs:
             --exclude='SOURCES.md' \
             ./ _site/
 
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
+      # No configure-pages step: it calls GET /repos/{owner}/{repo}/pages and
+      # returns 404 until Pages is turned on in Settings (GitHub Actions source).
 
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: _site
 
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
